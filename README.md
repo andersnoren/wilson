@@ -1,5 +1,14 @@
 # Wilson
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/wilson?label=WordPress.org)](https://wordpress.org/themes/wilson/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/wilson)](https://wordpress.org/themes/wilson/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/wilson)](https://wordpress.org/support/theme/wilson/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-wilson.andersnoren.se-1f1f1f)](https://wilson.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=wilson)
+
 Wilson is a clean, simple and responsive theme for personal sites and blogs. Features responsive design, retina-ready assets, Block Editor support, custom accent color support, custom logo support, page templates, and editor styles.
 
 ![Wilson](https://github.com/andersnoren/wilson/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Wilson is a clean, simple and responsive theme for personal sites and blogs. Fea
 You can download the latest stable release of Wilson [from WordPress.org](https://wordpress.org/themes/wilson/).
 
 ## Installing Wilson
-1. Download the latest stable version of Wilson through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Wilson”. You can also download it from [WordPress.org](https://wordpress.org/themes/wilson/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
